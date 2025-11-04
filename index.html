@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gửi em, người con gái anh thương!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Clock -->
+    <div class="clock-container">
+        <div class="clock-display" id="clock">00:00:00</div>
+        <div class="clock-date" id="date">Thứ Hai, 00/00/0000</div>
+    </div>
+
+    <!-- Music Player -->
+    <div class="music-player">
+        <button class="music-btn" id="musicToggle" title="Click: Bật nhạc | Double-click: Mở YouTube">🎵</button>
+        <div class="music-info" id="musicInfo">Nhạc lãng mạn...</div>
+    </div>
+
+    <!-- Decorative elements -->
+    <div class="decoration decoration-1">💕</div>
+    <div class="decoration decoration-2">🌹</div>
+    <div class="decoration decoration-3">💗</div>
+    <div class="decoration decoration-4">🌸</div>
+    <div class="decoration decoration-5">💖</div>
+    <div class="decoration decoration-6">🌺</div>
+    <div class="decoration decoration-7">❤️</div>
+    <div class="decoration decoration-8">🌷</div>
+
+    <div class="envelope-wrapper">
+        <div id="envelope" class="envelope">
+            <div class="front">
+                <div class="stamp">
+                    <img src="https://i.imgur.com/X1QDC8A.png" alt="Stamp">
+                </div>
+                <div class="address">
+                    <p class="receiver-name">Gửi Em!</p>
+                </div>
+                <div class="open-text">Nhấn để mở</div>
+            </div>
+            <div class="back">
+                <div class="letter" id="letter">
+                    <h1>Gửi Tới Em...</h1>
+                    <p class="greeting">Em à,</p>
+                    <p>Có những điều anh chưa bao giờ dám nói. Mỗi khi ở bên em, anh lại thấy lòng mình xao xuyến. Nụ cười của em như nắng mai, sưởi ấm trái tim anh.</p>
+                    <p>Anh biết mình không phải là người hoàn hảo, nhưng anh nguyện dùng cả cuộc đời này để che chở và mang lại hạnh phúc cho em.</p>
+                    <p class="question">Em có đồng ý làm người yêu anh không?</p>
+                    <div class="buttons">
+                        <button id="yesBtn">Đồng ý</button>
+                        <button id="noBtn">Không đồng ý</button>
+                    </div>
+                </div>
+                <div class="flap left-flap"></div>
+                <div class="flap right-flap"></div>
+                <div class="flap top-flap"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="result-message" class="hidden"></div>
+
+    <!-- Audio -->
+    <audio id="bgMusic" loop>
+        <source src="https://www.youtube.com/watch?v=oWENAdVkHRk" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
